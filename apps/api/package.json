@@ -19,11 +19,11 @@
     "@games/contract": "workspace:*",
     "@games/trap-the-orb-engine": "workspace:*",
     "@hono/node-server": "^2.1.1",
-    "better-auth": "^1.7.5",
+    "better-auth": "^1.7.7",
     "drizzle-orm": "^0.45.3",
     "hono": "^4.13.9",
     "postgres": "^3.4.9",
-    "zod": "^4.6.5"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/node": "^24.13.3",

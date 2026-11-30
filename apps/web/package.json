@@ -22,11 +22,11 @@
     "@games/contract": "workspace:*",
     "@games/trap-the-orb-engine": "workspace:*",
     "@tanstack/react-query": "^5.103.2",
-    "better-auth": "^1.7.5",
+    "better-auth": "^1.7.7",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "three": "0.180.0",
-    "zod": "^4.6.5"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@playwright/test": "^1.63.0",
@@ -43,7 +43,7 @@
     "jsdom": "^30.1.1",
     "tailwindcss": "^4.3.3",
     "typescript": "~6.0.2",
-    "vite": "^8.3.0",
+    "vite": "^8.3.3",
     "vitest": "^5.0.1"
   }
 }
