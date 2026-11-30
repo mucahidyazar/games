@@ -147,9 +147,14 @@ describe('readPalette', () => {
   it('prefers design tokens defined on the root element', () => {
     const root = document.createElement('div')
     root.style.setProperty('--color-wall', '#123456')
+    document.body.append(root)
 
-    expect(readPalette(root).wall).toBe('#123456')
-    expect(readPalette(root).captured).toBe('#dcf1f0')
+    try {
+      expect(readPalette(root).wall).toBe('#123456')
+      expect(readPalette(root).captured).toBe('#dcf1f0')
+    } finally {
+      root.remove()
+    }
   })
 })
 
