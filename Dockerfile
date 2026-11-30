@@ -25,7 +25,8 @@ COPY packages/trap-the-orb-engine/package.json packages/trap-the-orb-engine/
 RUN pnpm install --frozen-lockfile
 
 COPY . .
-RUN --network=none CI=true pnpm lint && pnpm typecheck && pnpm test
+RUN --network=none env -i HOME="$HOME" PATH="$PATH" CI=true sh -ec \
+    'pnpm lint && pnpm typecheck && pnpm -r --workspace-concurrency=1 test --maxWorkers=2'
 RUN pnpm audit --audit-level=high
 
 # Public, build-time settings of the site: Vite embeds VITE_* values in the JavaScript bundle.
