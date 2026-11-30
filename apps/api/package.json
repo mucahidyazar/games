@@ -18,21 +18,21 @@
     "@electric-sql/pglite": "^0.5.8",
     "@games/contract": "workspace:*",
     "@games/trap-the-orb-engine": "workspace:*",
-    "@hono/node-server": "^2.1.1",
+    "@hono/node-server": "2.1.11",
     "better-auth": "^1.7.7",
     "drizzle-orm": "^0.45.3",
-    "hono": "^4.13.9",
+    "hono": "4.13.23",
     "postgres": "^3.4.9",
     "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/node": "^24.13.3",
-    "@vitest/coverage-v8": "^5.0.1",
+    "@vitest/coverage-v8": "5.0.5",
     "drizzle-kit": "^0.31.11",
     "tsup": "^8.5.1",
     "tsx": "^4.23.15",
     "typescript": "~6.0.2",
-    "vitest": "^5.0.1"
+    "vitest": "5.0.5"
   },
   "engines": {
     "node": ">=24"
